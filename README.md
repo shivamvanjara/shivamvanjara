@@ -33,7 +33,7 @@ Explore job matches ranked by skills and location, then follow an agreement from
 <td width="50%" valign="top">
 <a href="https://fairdose.vercel.app/#demo"><img src="assets/fairdose.jpg" width="100%" alt="FairDose medicine price comparison"></a>
 <h3>FairDose</h3>
-Try a sample prescription, review the medicines recognized by OCR and estimate monthly savings across pack sizes.
+Try a sample prescription, review the medicines recognized by OCR and estimate monthly savings for matching pack sizes.
 <p><sub>React · Firebase · Google Cloud Vision</sub></p>
 <a href="https://fairdose.vercel.app/#demo"><strong>Try a prescription ↗</strong></a> · <a href="https://github.com/shivamvanjara/FairDose">Code</a>
 </td>
