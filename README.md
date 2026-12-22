@@ -1,28 +1,66 @@
-# Hi, I’m Shivam Vanjara
+<img src="assets/header.svg" width="100%" alt="Shivam Vanjara | Full-stack development and machine learning | Open to internships">
 
-I’m a computer engineering student at Birla Vishwakarma Mahavidyalaya in Gujarat, graduating in 2028. I build full-stack applications and train machine learning models. I’m looking for software engineering and ML internships and entry-level roles.
+<p align="center">
+  <a href="https://shivam-vanjara-portfolio.vercel.app/"><strong>View portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shivam-vanjara-01a875333/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/shivamvanjara3344/"><strong>LeetCode ↗</strong></a>
+</p>
 
-[Portfolio](https://shivam-vanjara-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shivam-vanjara-01a875333/) · [LeetCode](https://leetcode.com/u/shivamvanjara3344/)
+I’m a **Computer Engineering student at Birla Vishwakarma Mahavidyalaya, Gujarat**, graduating in **2028**. I build web apps and train machine learning models. My favorite part is connecting the two, like turning a worker’s skills into a ranked list of jobs in TrustLink.
 
-## Selected projects
+<p align="center"><strong>3 internships</strong> &nbsp; · &nbsp; <strong>200+ LeetCode problems solved</strong> &nbsp; · &nbsp; <strong>2 hackathon finals</strong></p>
 
-| Project | What I built | Demo |
-| --- | --- | --- |
-| [Flat Price Prediction](https://github.com/shivamvanjara/flat_price_prediction) | Compared three regression models for apartment pricing. The best reached about 0.85 R² on held-out data. | [Try it](https://flat-price-prediction.vercel.app) |
-| [FairDose](https://github.com/shivamvanjara/fairdose) | Extracts medicine names from prescription images and compares prices by active ingredient. | [Try it](https://fairdose.vercel.app) |
-| [TrustLink](https://github.com/shivamvanjara/-trustlink) | Connects workers and employers through job agreements, email verification and test payments. | [Explore](https://trustlink-sable.vercel.app) |
-| [SocietyOS](https://github.com/shivamvanjara/SocietyOS) | Manages visitor access, billing, resident complaints and bookings for housing societies. | [Explore](https://societyos-blond.vercel.app) |
+## Featured projects
 
-## Experience and research
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://societyos-blond.vercel.app/demo.html"><img src="assets/societyos-blond.jpg" width="100%" alt="SocietyOS housing dashboard"></a>
+<h3>SocietyOS</h3>
+Switch between resident, security guard and admin views to see how a housing society handles visitors, maintenance and billing.
+<p><sub>React · Express · PostgreSQL · Prisma</sub></p>
+<a href="https://societyos-blond.vercel.app/demo.html"><strong>Try the role demo ↗</strong></a> · <a href="https://github.com/shivamvanjara/SocietyOS">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://trustlink-sable.vercel.app/demo"><img src="assets/trustlink-sable.jpg" width="100%" alt="TrustLink employment platform"></a>
+<h3>TrustLink</h3>
+Explore job matches ranked by skills and location, then follow an agreement from the worker’s and employer’s perspectives.
+<p><sub>React · Node.js · MongoDB · TF-IDF</sub></p>
+<a href="https://trustlink-sable.vercel.app/demo"><strong>Explore job matches ↗</strong></a> · <a href="https://github.com/shivamvanjara/-trustlink">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fairdose.vercel.app/#demo"><img src="assets/fairdose.jpg" width="100%" alt="FairDose medicine price comparison"></a>
+<h3>FairDose</h3>
+Try a sample prescription, review the medicines recognized by OCR and estimate monthly savings across pack sizes.
+<p><sub>React · Firebase · Google Cloud Vision</sub></p>
+<a href="https://fairdose.vercel.app/#demo"><strong>Try a prescription ↗</strong></a> · <a href="https://github.com/shivamvanjara/fairdose">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://flat-price-prediction.vercel.app/"><img src="assets/flat-price-prediction.jpg" width="100%" alt="Flat Price Prediction estimator"></a>
+<h3>Flat Price Prediction</h3>
+Change property details to explore price estimates from a Random Forest model trained on 500 records across five districts.
+<p><sub>Python · Flask · scikit-learn</sub></p>
+<a href="https://flat-price-prediction.vercel.app/"><strong>Estimate a price ↗</strong></a> · <a href="https://github.com/shivamvanjara/flat_price_prediction">Code</a>
+</td>
+</tr>
+</table>
 
-At Sparks to Ideas, I cleaned datasets, engineered features and trained different models in scikit-learn. I compared their predictions to understand each model’s strengths and limitations. My earlier internships covered live exchange-rate APIs and Django backends.
+## Experience & research
 
-I’m currently studying when a classification system should send low-confidence predictions to a large language model for a second evaluation.
+- **AI/ML trainee at Sparks to Ideas** — I cleaned datasets, engineered features and compared how different scikit-learn models performed on the same data.
+- **Web development** — Across two earlier internships, I worked with live exchange-rate APIs and built Django backends.
+- **Research in progress** — When a classifier is uncertain, can a second evaluation by a large language model improve the result?
+- **Hackathons** — Finalist at Atmiya and BH Gardi.
 
-## Toolkit
+## Technical skills
 
-- **Languages** — Python, JavaScript, C, C++, Java, PHP
-- **Web and databases** — React, Node.js, Express, Django, Flask, .NET, PostgreSQL
-- **Machine learning** — scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
+| Area | Tools and languages |
+| --- | --- |
+| Languages | Python, JavaScript, C, C++, Java, PHP |
+| Web development | React, Node.js, Express, Django, Flask, .NET |
+| Data & storage | PostgreSQL, MongoDB, Firebase, Prisma |
+| Machine learning | scikit-learn, pandas, NumPy, Matplotlib, Seaborn |
 
-I’ve solved 150+ LeetCode problems and reached the finals of the Atmiya and BH Gardi hackathons.
+I’m looking for **software engineering and machine learning internships** and entry-level opportunities. [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/shivam-vanjara-01a875333/)

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 238" width="1080" height="238">
+<title>Shivam Vanjara — Full-stack development and machine learning</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#08152f"/><stop offset="1" stop-color="#202765"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#6195ff" stop-opacity="0"/><stop offset=".45" stop-color="#58e5ff"/><stop offset="1" stop-color="#b293ff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c4d8ff" opacity=".2"/></pattern>
+<clipPath id="frame"><rect width="1080" height="238" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1080" height="238" fill="url(#bg)"/>
+<rect x="618" width="462" height="238" fill="url(#dots)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.6">
+<path d="M560 167 C730 220 751 -90 887 97 S1035 175 1140 60"/>
+<path d="M560 170 C730 213 751 -76 887 101 S1035 167 1140 63"/>
+<path d="M560 173 C730 206 751 -62 887 105 S1035 159 1140 66"/>
+<path d="M560 176 C730 199 751 -48 887 109 S1035 151 1140 69"/>
+<path d="M560 179 C730 192 751 -34 887 113 S1035 143 1140 72"/>
+<path d="M560 182 C730 185 751 -20 887 117 S1035 135 1140 75"/>
+<path d="M560 185 C730 178 751 -6 887 121 S1035 127 1140 78"/>
+<path d="M560 188 C730 171 751 8 887 125 S1035 119 1140 81"/>
+<path d="M560 191 C730 164 751 22 887 129 S1035 111 1140 84"/>
+<path d="M560 194 C730 157 751 36 887 133 S1035 103 1140 87"/>
+<path d="M560 197 C730 150 751 50 887 137 S1035 95 1140 90"/>
+<path d="M560 200 C730 143 751 64 887 141 S1035 87 1140 93"/>
+<path d="M560 203 C730 136 751 78 887 145 S1035 79 1140 96"/>
+<path d="M560 206 C730 129 751 92 887 149 S1035 71 1140 99"/>
+<path d="M560 209 C730 122 751 106 887 153 S1035 63 1140 102"/>
+<path d="M560 212 C730 115 751 120 887 157 S1035 55 1140 105"/>
+<path d="M560 215 C730 108 751 134 887 161 S1035 47 1140 108"/>
+<path d="M560 218 C730 101 751 148 887 165 S1035 39 1140 111"/>
+<path d="M560 221 C730 94 751 162 887 169 S1035 31 1140 114"/>
+<path d="M560 224 C730 87 751 176 887 173 S1035 23 1140 117"/>
+<path d="M560 227 C730 80 751 190 887 177 S1035 15 1140 120"/>
+<path d="M560 230 C730 73 751 204 887 181 S1035 7 1140 123"/>
+<path d="M560 233 C730 66 751 218 887 185 S1035 -1 1140 126"/>
+<path d="M560 236 C730 59 751 232 887 189 S1035 -9 1140 129"/>
+<path d="M560 239 C730 52 751 246 887 193 S1035 -17 1140 132"/>
+<path d="M560 242 C730 45 751 260 887 197 S1035 -25 1140 135"/>
+</g>
+<g font-family="Arial, sans-serif">
+<circle cx="57" cy="51" r="6" fill="#55efc1"/>
+<text x="76" y="57" fill="#9ef6dc" font-weight="bold" font-size="17" letter-spacing="3">OPEN TO INTERNSHIPS</text>
+<text x="48" y="139" font-size="73" font-weight="bold" letter-spacing="-3" fill="white">Shivam Vanjara</text>
+<text x="52" y="189" font-size="27" fill="#c7d9ff">Full-stack development · Machine learning</text>
+</g></g></svg>
