@@ -26,7 +26,7 @@ Switch between resident, security guard and admin views to see how a housing soc
 <h3>TrustLink</h3>
 Explore job matches ranked by skills and location, then follow an agreement from the worker’s and employer’s perspectives.
 <p><sub>React · Node.js · MongoDB · TF-IDF</sub></p>
-<a href="https://trustlink-sable.vercel.app/demo"><strong>Explore job matches ↗</strong></a> · <a href="https://github.com/shivamvanjara/-trustlink">Code</a>
+<a href="https://trustlink-sable.vercel.app/demo"><strong>Explore job matches ↗</strong></a> · <a href="https://github.com/shivamvanjara/TrustLink">Code</a>
 </td>
 </tr>
 <tr>
@@ -35,17 +35,19 @@ Explore job matches ranked by skills and location, then follow an agreement from
 <h3>FairDose</h3>
 Try a sample prescription, review the medicines recognized by OCR and estimate monthly savings across pack sizes.
 <p><sub>React · Firebase · Google Cloud Vision</sub></p>
-<a href="https://fairdose.vercel.app/#demo"><strong>Try a prescription ↗</strong></a> · <a href="https://github.com/shivamvanjara/fairdose">Code</a>
+<a href="https://fairdose.vercel.app/#demo"><strong>Try a prescription ↗</strong></a> · <a href="https://github.com/shivamvanjara/FairDose">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://flat-price-prediction.vercel.app/"><img src="assets/flat-price-prediction.jpg" width="100%" alt="Flat Price Prediction estimator"></a>
 <h3>Flat Price Prediction</h3>
 Change property details to explore price estimates from a Random Forest model trained on 500 records across five districts.
 <p><sub>Python · Flask · scikit-learn</sub></p>
-<a href="https://flat-price-prediction.vercel.app/"><strong>Estimate a price ↗</strong></a> · <a href="https://github.com/shivamvanjara/flat_price_prediction">Code</a>
+<a href="https://flat-price-prediction.vercel.app/"><strong>Estimate a price ↗</strong></a> · <a href="https://github.com/shivamvanjara/Flat-Price-Prediction">Code</a>
 </td>
 </tr>
 </table>
+
+Also built **[Stock Management System](https://github.com/shivamvanjara/Stock-Management-System)** for employee stock requests, admin approvals and inventory reporting.
 
 ## Experience & research
 
